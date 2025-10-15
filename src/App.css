@@ -1,0 +1,167 @@
+/* O container principal da aplicação */
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #222;
+  color: white;
+  padding: 1.2rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Navegação */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: #444;
+  padding: 1rem 0;
+  flex-shrink: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* botão de logout menor e alinhado */
+.logout-button {
+  display: inline-block;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.25rem 0.6rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 0.4rem;
+}
+.logout-button:hover {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,215,0,0.3);
+}
+
+/* Conteúdo principal */
+main {
+  flex: 1; /* ocupa todo o espaço disponível */
+  padding: 2rem;
+  display: flex;
+  align-items: center;      /* centraliza verticalmente */
+  justify-content: center;  /* centraliza horizontalmente */
+  background-color: #fff;
+  overflow-y: auto;
+}
+
+/* Dashboard layout */
+.dashboard {
+  display: flex;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+}
+.sidebar {
+  width: 220px;
+  background: #1f2937;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.sidebar h2 { margin: 0 0 1rem 0 }
+.sidebar nav ul { list-style: none; padding: 0; margin: 0 }
+.sidebar nav li { margin: 0.6rem 0 }
+.sidebar a { color: #cbd5e1 }
+.dashboard-content {
+  flex: 1;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.cards { display:flex; gap:1rem; margin-top:1rem }
+.card { background:#f3f4f6; padding:1rem; border-radius:8px; width:140px; text-align:center }
+
+.profile-grid { display:flex; gap:1rem; align-items:center }
+.avatar { font-size:3rem; width:80px; height:80px; display:flex; align-items:center; justify-content:center; background:#f3f4f6; border-radius:10px }
+
+.setting { margin:0.8rem 0 }
+
+
+/* Rodapé */
+footer {
+  background-color: #222;
+  color: #ccc;
+  padding: 1rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+/* ---- LOGIN PAGE ---- */
+.login-container {
+  background-color: #fff;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: left;
+}
+
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #222;
+}
+
+.message {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: 500;
+}
